@@ -144,7 +144,7 @@ http://67.215.237.218:5002/bs07.m3u8?token=guoziyun&gid=gx01&channel=zhongying
 # https://naori-test.netgenx.site/pxx.php?shk_cid=bs07
 
 
-#EXTINF:-1 group-title="Movies" tvg-id="BS10プレミアム.jp" tvg-name="BS 10 Premium" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_10_premium.png",BS 10 Premium
+#EXTINF:-1 group-title="Movies" tvg-id="ＢＳ１０プレミアム.jp" tvg-name="BS 10 Premium" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_10_premium.png",BS 10 Premium
 http://67.215.237.218:5002/bs08.m3u8?token=guoziyun&gid=gx01&channel=zhongying
 
 # group-title="Movies" tvg-id="BS10プレミアム.jp" tvg-name="BS 10 Premium" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_10_premium.png",BS 10 Premium
@@ -205,7 +205,6 @@ https://naori-test.netgenx.site/pxx.php?shk_cid=cs04
 #EXTINF:-1 group-title="Movies" tvg-id="CH.660" tvg-name="Family Gekijyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/family_gekijyo.png",Family Gekijyo
 http://67.215.237.218:5002/cs20.m3u8?token=guoziyun&gid=gx01&channel=zhongying
 
-
 #EXTINF:-1 group-title="Movies" tvg-id="CH.660" tvg-name="Family Gekijyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/family_gekijyo.png",Family Gekijyo
 http://haru.charandom.blog/stream/jp/family_gekijyo/stream-output.m3u8?mode=hls
 
@@ -220,23 +219,11 @@ http://haru.charandom.blog/stream/jp/home_drama_channel/stream-output.m3u8?mode=
 https://naori-test.netgenx.site/pxx.php?shk_cid=cs05
 
 
-
-
 #EXTINF:-1 group-title="Movies" tvg-id="rch_59" tvg-name="Neco Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/neco_channel.png",Neco Channel
 http://haru.charandom.blog/stream/jp/neco_ch/stream-output.m3u8?mode=hls
 
 #EXTINF:-1 group-title="Movies" tvg-id="CH.631" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/the_cinema.png",TheCinema
 http://haru.charandom.blog/stream/jp/the_cinema/stream-output.m3u8?mode=hls
-
-
-
-
-
-
-
-
-
-
 
 
 #EXTINF:-1 group-title="CCTV",CCTV1
