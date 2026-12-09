@@ -1,48 +1,47 @@
 #EXTM3U url-tvg="https://github.io,https://skinred78.github.io/jp-iptv-epg/jp-epg-merged.xml,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://jp-epg-26f0ce.gitlab.io/k3v9qm/guide.xml.gz" tvg-shift=0 m3uautoload=1
 
 
-#EXTINF:-1 group-title="JPTV" tvg-id="NHK東京 総合.jp" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png",NHKG
+#EXTINF:-1 group-title="JPTV" tvg-id="NHK東京　総合.jp" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png",NHKG
 http://203.156.125.135:5002/hdgd01.m3u8?token=guoziyun&amp;channel=zhongying&amp;uin=213241&amp;ts=1745789747&amp;sign=71586aae3a1a8dbb37b4d453a7063ad5dcefcca28c16fe0d001fa1a5f2ae0cf5
 
-#EXTINF:-1 group-title="JPTV" tvg-id="NHK東京 総合.jp" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png",NHKG
-http://haru.charandom.blog/stream/jp/nhk_g/stream-output.m3u8?mode=hls
+# group-title="JPTV" tvg-id="NHK東京　総合.jp" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png",NHKG
+# http://haru.charandom.blog/stream/jp/nhk_g/stream-output.m3u8?mode=hls
 
-#EXTINF:-1 group-title="JPTV" tvg-id="NHK東京 総合.jp" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png",NHKG
-https://naori-test.netgenx.site/pxx.php?shk_cid=gd01
+# group-title="JPTV" tvg-id="NHK東京　総合.jp" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png",NHKG
+# https://naori-test.netgenx.site/pxx.php?shk_cid=gd01
 
-#EXTINF:-1 group-title="JPTV" tvg-id="NHK東京 総合.jp" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png",NHK G
+#EXTINF:-1 group-title="JPTV" tvg-id="NHK東京　総合.jp" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png",NHK G
 http://tsb-mega.i9.ee/stream/nhkg_avc_1080p
 
-#EXTINF:-1 group-title="JPTV" tvg-id="NHK東京 総合.jp" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png",NHKG
+#EXTINF:-1 group-title="JPTV" tvg-id="NHK東京　総合.jp" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png",NHKG
 http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd01&isp=5
 
-#EXTINF:-1 group-title="JPTV" tvg-id="NHK東京 総合.jp" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png",NHKG
+#EXTINF:-1 group-title="JPTV" tvg-id="NHK東京　総合.jp" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png",NHKG
 http://67.215.237.218:5002/gd01.m3u8?token=guoziyun&channel=zhongying
 
-#EXTINF:-1 group-title="JPTV" tvg-id="NHK東京・教育_jp" tvg-name="NHK E" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_e.png",NHK E
+#EXTINF:-1 group-title="JPTV" tvg-id="NHK東京　教育.jp" tvg-name="NHK E" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_e.png",NHK E
 http://203.156.125.135:5002/hdgd02.m3u8?token=guoziyun&amp;channel=zhongying&amp;uin=213241&amp;ts=1745789747&amp;sign=71586aae3a1a8dbb37b4d453a7063ad5dcefcca28c16fe0d001fa1a5f2ae0cf5
 
-#EXTINF:-1 group-title="JPTV" tvg-id="NHK東京・教育_jp" tvg-name="NHK E" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_e.png",NHK E
-http://haru.charandom.blog/stream/jp/nhk_e/stream-output.m3u8?mode=hls
+# group-title="JPTV" tvg-id="NHK東京　教育.jp" tvg-name="NHK E" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_e.png",NHK E
+# http://haru.charandom.blog/stream/jp/nhk_e/stream-output.m3u8?mode=hls
 
-#EXTINF:-1 group-title="JPTV" tvg-id="NHK東京・教育_jp" tvg-name="NHK E" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_e.png",NHK E
-https://naori-test.netgenx.site/pxx.php?shk_cid=gd02
+# group-title="JPTV" tvg-id="NHK東京　教育.jp" tvg-name="NHK E" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_e.png",NHK E
+# https://naori-test.netgenx.site/pxx.php?shk_cid=gd02
 
 
-
-#EXTINF:-1 group-title="JPTV" tvg-id="日本テレビ_jp" tvg-name="NTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ntv.png",NTV
+#EXTINF:-1 group-title="JPTV" tvg-id="日本テレビ.jp" tvg-name="NTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ntv.png",NTV
 https://ntv5.mov3.co/hls/ntv.m3u8
 
-#EXTINF:-1 group-title="JPTV" tvg-id="日本テレビ_jp" tvg-name="NTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ntv.png",NTV
+#EXTINF:-1 group-title="JPTV" tvg-id="日本テレビ.jp" tvg-name="NTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ntv.png",NTV
 http://203.156.125.135:5002/hdgd03.m3u8?token=guoziyun&amp;channel=zhongying&amp;uin=213241&amp;ts=1745789747&amp;sign=71586aae3a1a8dbb37b4d453a7063ad5dcefcca28c16fe0d001fa1a5f2ae0cf5
 
-#EXTINF:-1 group-title="JPTV" tvg-id="日本テレビ_jp" tvg-name="NTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ntv.png",NTV
+#EXTINF:-1 group-title="JPTV" tvg-id="日本テレビ.jp" tvg-name="NTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ntv.png",NTV
 https://haru.charandom.blog/stream/jp/ntv/stream-output.m3u8?mode=hls
 
-#EXTINF:-1 group-title="JPTV" tvg-id="日本テレビ_jp" tvg-name="NTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ntv.png",NTV
+#EXTINF:-1 group-title="JPTV" tvg-id="日本テレビ.jp" tvg-name="NTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ntv.png",NTV
 https://naori-test.netgenx.site/pxx.php?shk_cid=gd03
 
-#EXTINF:-1 group-title="JPTV" tvg-id="日本テレビ_jp" tvg-name="NTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ntv.png",NTV
+#EXTINF:-1 group-title="JPTV" tvg-id="日本テレビ.jp" tvg-name="NTV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/ntv.png",NTV
 http://67.215.237.218:5002/gd03.m3u8?token=guoziyun&channel=zhongying
 
 
@@ -64,45 +63,45 @@ http://67.215.237.218:5002/gd06.m3u8?token=guoziyun&channel=zhongying
 
 
 
-#EXTINF:-1 group-title="JPTV" tvg-id="TBS_jp" tvg-name="TBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tbs.png",TBS
+#EXTINF:-1 group-title="JPTV" tvg-id="TBS.jp" tvg-name="TBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tbs.png",TBS
 https://tbs5.mov3.co/hls/tbs.m3u8
 
-#EXTINF:-1 group-title="JPTV" tvg-id="TBS_jp" tvg-name="TBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tbs.png",TBS
+#EXTINF:-1 group-title="JPTV" tvg-id="TBS.jp" tvg-name="TBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tbs.png",TBS
 http://203.156.125.135:5002/hdgd04.m3u8?token=guoziyun&amp;channel=zhongying&amp;uin=213241&amp;ts=1745789747&amp;sign=71586aae3a1a8dbb37b4d453a7063ad5dcefcca28c16fe0d001fa1a5f2ae0cf5
 
-#EXTINF:-1 group-title="JPTV" tvg-id="TBS_jp" tvg-name="TBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tbs.png",TBS
+#EXTINF:-1 group-title="JPTV" tvg-id="TBS.jp" tvg-name="TBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tbs.png",TBS
 https://haru.charandom.blog/stream/jp/tbs/stream-output.m3u8?mode=hls
 
-#EXTINF:-1 group-title="JPTV" tvg-id="TBS_jp" tvg-name="TBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tbs.png",TBS
+#EXTINF:-1 group-title="JPTV" tvg-id="TBS.jp" tvg-name="TBS" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tbs.png",TBS
 https://naori-test.netgenx.site/pxx.php?shk_cid=gd04
 
 
 
-#EXTINF:-1 group-title="JPTV" tvg-id="テレ東_jp" tvg-name="TV Tokyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_tokyo.png",TV Tokyo
+#EXTINF:-1 group-title="JPTV" tvg-id="テレ東.jp" tvg-name="TV Tokyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_tokyo.png",TV Tokyo
 https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
 
-#EXTINF:-1 group-title="JPTV" tvg-id="テレ東_jp" tvg-name="TV Tokyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_tokyo.png",TV Tokyo
+#EXTINF:-1 group-title="JPTV" tvg-id="テレ東.jp" tvg-name="TV Tokyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_tokyo.png",TV Tokyo
 http://203.156.125.135:5002/hdgd07.m3u8?token=guoziyun&amp;channel=zhongying&amp;uin=213241&amp;ts=1745789747&amp;sign=71586aae3a1a8dbb37b4d453a7063ad5dcefcca28c16fe0d001fa1a5f2ae0cf5
 
-#EXTINF:-1 group-title="JPTV" tvg-id="テレ東_jp" tvg-name="TV Tokyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_tokyo.png",TV Tokyo
+#EXTINF:-1 group-title="JPTV" tvg-id="テレ東.jp" tvg-name="TV Tokyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_tokyo.png",TV Tokyo
 https://haru.charandom.blog/stream/jp/tv_tokyo/stream-output.m3u8?mode=hls
 
-#EXTINF:-1 group-title="JPTV" tvg-id="テレ東_jp" tvg-name="TV Tokyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_tokyo.png",TV Tokyo
+#EXTINF:-1 group-title="JPTV" tvg-id="テレ東.jp" tvg-name="TV Tokyo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/tv_tokyo.png",TV Tokyo
 https://naori-test.netgenx.site/pxx.php?shk_cid=gd07
 
 
 
 
-#EXTINF:-1 group-title="JPTV" tvg-id="フジテレビ_jp" tvg-name="Fuji TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuji_tv.png",Fuji TV
+#EXTINF:-1 group-title="JPTV" tvg-id="フジテレビ.jp" tvg-name="Fuji TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuji_tv.png",Fuji TV
 https://fujitv4.mov3.co/hls/fujitv.m3u8
 
-#EXTINF:-1 group-title="JPTV" tvg-id="フジテレビ_jp" tvg-name="Fuji TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuji_tv.png",Fuji TV
+#EXTINF:-1 group-title="JPTV" tvg-id="フジテレビ.jp" tvg-name="Fuji TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuji_tv.png",Fuji TV
 http://203.156.125.135:5002/hdgd05.m3u8?token=guoziyun&amp;channel=zhongying&amp;uin=213241&amp;ts=1745789747&amp;sign=71586aae3a1a8dbb37b4d453a7063ad5dcefcca28c16fe0d001fa1a5f2ae0cf5
 
-#EXTINF:-1 group-title="JPTV" tvg-id="フジテレビ_jp" tvg-name="Fuji TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuji_tv.png",Fuji TV
+#EXTINF:-1 group-title="JPTV" tvg-id="フジテレビ.jp" tvg-name="Fuji TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuji_tv.png",Fuji TV
 https://haru.charandom.blog/stream/jp/fuji_tv/stream-output.m3u8?mode=hls
 
-#EXTINF:-1 group-title="JPTV" tvg-id="フジテレビ_jp" tvg-name="Fuji TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuji_tv.png",Fuji TV
+#EXTINF:-1 group-title="JPTV" tvg-id="フジテレビ.jp" tvg-name="Fuji TV" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fuji_tv.png",Fuji TV
 https://naori-test.netgenx.site/pxx.php?shk_cid=gd05
 
 
@@ -120,57 +119,59 @@ http://15.204.246.24:8080/HBOPlusHD/index.m3u8
 #EXTINF:-1 group-title="Movies" language="English" audio-track="eng" ,Universal
 http://15.204.246.24:8080/UniversalHD/index.m3u8
 
-#EXTINF:-1 group-title="Movies" tvg-id="CH.621" tvg-name="WOWOW Prime" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_prime.png",WOWOW Prime
+#EXTINF:-1 group-title="Movies" tvg-id="WOWOWプライム.jp" tvg-name="WOWOW Prime" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_prime.png",WOWOW Prime
 http://67.215.237.218:5002/bs12.m3u8?token=guoziyun&gid=gx01&channel=zhongying
 
 
-#EXTINF:-1 group-title="Movies" tvg-id="CH.621" tvg-name="WOWOW Prime" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_prime.png",WOWOW Prime
+#EXTINF:-1 group-title="Movies" tvg-id="WOWOWプライム.jp" tvg-name="WOWOW Prime" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_prime.png",WOWOW Prime
 http://haru.charandom.blog/stream/jp/wowow_prime/stream-output.m3u8?mode=hls
 
-#EXTINF:-1 group-title="Movies" tvg-id="CH.621" tvg-name="WOWOW Prime" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_prime.png",WOWOW Prime
+#EXTINF:-1 group-title="Movies" tvg-id="WOWOWプライム.jp" tvg-name="WOWOW Prime" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_prime.png",WOWOW Prime
 https://naori-test.netgenx.site/pxx.php?shk_cid=bs12
 
 
-
-
-#EXTINF:-1 group-title="Movies" tvg-id="CH.622" tvg-name="WOWOW Live" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_live.png",WOWOW Live
+#EXTINF:-1 group-title="Movies" tvg-id="WOWOWライブ.jp" tvg-name="WOWOW Live" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_live.png",WOWOW Live
 http://67.215.237.218:5002/bs20.m3u8?token=guoziyun&gid=gx01&channel=zhongying
 
 
-#EXTINF:-1 group-title="Movies" tvg-id="CH.622" tvg-name="WOWOW Live" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_live.png",WOWOW Live
+#EXTINF:-1 group-title="Movies" tvg-id="WOWOWライブ.jp" tvg-name="WOWOW Live" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_live.png",WOWOW Live
 http://haru.charandom.blog/stream/jp/wowow_live/stream-output.m3u8?mode=hls
 
-#EXTINF:-1 group-title="Movies" tvg-id="CH.622" tvg-name="WOWOW Live" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_live.png",WOWOW Live
+#EXTINF:-1 group-title="Movies" tvg-id="WOWOWライブ.jp" tvg-name="WOWOW Live" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_live.png",WOWOW Live
 https://naori-test.netgenx.site/pxx.php?shk_cid=bs20
 
 
 
-#EXTINF:-1 group-title="Movies" tvg-id="CH.623" tvg-name="WOWOW Cinema" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_cinema.png",WOWOW Cinema
+#EXTINF:-1 group-title="Movies" tvg-id="WOWOWシネマ.jp" tvg-name="WOWOW Cinema" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_cinema.png",WOWOW Cinema
 http://67.215.237.218:5002/bs07.m3u8?token=guoziyun&gid=gx01&channel=zhongying
 
 
-#EXTINF:-1 group-title="Movies" tvg-id="CH.623" tvg-name="WOWOW Cinema" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_cinema.png",WOWOW Cinema
+#EXTINF:-1 group-title="Movies" tvg-id="WOWOWシネマ.jp" tvg-name="WOWOW Cinema" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_cinema.png",WOWOW Cinema
 http://haru.charandom.blog/stream/jp/wowow_cinema/stream-output.m3u8?mode=hls
 
-#EXTINF:-1 group-title="Movies" tvg-id="CH.623" tvg-name="WOWOW Cinema" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_cinema.png",WOWOW Cinema
+#EXTINF:-1 group-title="Movies" tvg-id="WOWOWシネマ.jp" tvg-name="WOWOW Cinema" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/wowow_cinema.png",WOWOW Cinema
 https://naori-test.netgenx.site/pxx.php?shk_cid=bs07
 
 
 
-#EXTINF:-1 group-title="Movies" tvg-id="CH.625" tvg-name="BS 10 Premium" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_10_premium.png",BS 10 Premium
+#EXTINF:-1 group-title="Movies" tvg-id="BS10プレミアム.jp" tvg-name="BS 10 Premium" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_10_premium.png",BS 10 Premium
 http://67.215.237.218:5002/bs08.m3u8?token=guoziyun&gid=gx01&channel=zhongying
 
-#EXTINF:-1 group-title="Movies" tvg-id="CH.625" tvg-name="BS 10 Premium" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_10_premium.png",BS 10 Premium
+#EXTINF:-1 group-title="Movies" tvg-id="BS10プレミアム.jp" tvg-name="BS 10 Premium" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_10_premium.png",BS 10 Premium
 http://haru.charandom.blog/stream/jp/bs_10_premium/stream-output.m3u8?mode=hls
-#EXTINF:-1 group-title="Movies" tvg-id="CH.625" tvg-name="BS 10 Premium" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_10_premium.png",BS 10 Premium
+#EXTINF:-1 group-title="Movies" tvg-id="BS10プレミアム.jp" tvg-name="BS 10 Premium" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bs_10_premium.png",BS 10 Premium
 
 https://naori-test.netgenx.site/pxx.php?shk_cid=bs08
 
+#EXTINF:-1 group-title="Movies" tvg-id="ムービープラス.jp" tvg-name="Movie Plus" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/movie_plus.png",Movie Plus
+http://67.215.237.218:5002/cs14.m3u8?token=guoziyun&gid=gx01&channel=zhongying
 
 
+#EXTINF:-1 group-title="Movies" tvg-id="ムービープラス.jp" tvg-name="Movie Plus" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/movie_plus.png",Movie Plus
+http://haru.charandom.blog/stream/jp/movie_plus/stream-output.m3u8?mode=hls
 
-# === Movies & Drama ===
-
+#EXTINF:-1 group-title="Movies" tvg-id="ムービープラス.jp" tvg-name="Movie Plus" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/movie_plus.png",Movie Plus
+https://naori-test.netgenx.site/pxx.php?shk_cid=cs14
 
 #EXTINF:-1 group-title="Movies" tvg-id="CH.629" tvg-name="Toei Channel" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/toei_channel.png",Toei Channel
 http://67.215.237.218:5002/cs27.m3u8?token=guoziyun&gid=gx01&channel=zhongying
@@ -189,20 +190,6 @@ http://haru.charandom.blog/stream/jp/eisei_gekijo/stream-output.m3u8?mode=hls
 
 #EXTINF:-1 group-title="Movies" tvg-id="CH.628" tvg-name="Eisei Gekijo" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/eisei_gekijo.png",Eisei Gekijo
 https://naori-test.netgenx.site/pxx.php?shk_cid=cs22
-
-
-
-#EXTINF:-1 group-title="Movies" tvg-id="CH.632" tvg-name="Movie Plus" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/movie_plus.png",Movie Plus
-http://67.215.237.218:5002/cs14.m3u8?token=guoziyun&gid=gx01&channel=zhongying
-
-
-#EXTINF:-1 group-title="Movies" tvg-id="CH.632" tvg-name="Movie Plus" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/movie_plus.png",Movie Plus
-http://haru.charandom.blog/stream/jp/movie_plus/stream-output.m3u8?mode=hls
-
-#EXTINF:-1 group-title="Movies" tvg-id="CH.632" tvg-name="Movie Plus" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/movie_plus.png",Movie Plus
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs14
-
-
 
 
 #EXTINF:-1 group-title="Movies" tvg-id="CH.634" tvg-name="Nihon Eiga Senmon" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nihon_eiga_senmon.png",Nihon Eiga Senmon
