@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_JP2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz" tvg-shift=0 m3uautoload=1
+#EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_JP2.xml.gz,https://www.open-epg.com/files/argentina.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz" tvg-shift=0 m3uautoload=1
 
 
 #EXTINF:-1 group-title="JPTV" tvg-id="NHK東京　総合.jp" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png",NHKG
@@ -106,7 +106,7 @@ https://naori-test.netgenx.site/pxx.php?shk_cid=gd05
 
 
 
-#EXTINF:-1 group-title="Movies" tvg-id="SONY.MOVIES.HD..uy" tvg-shift="2" tvg-name="Sony Movies LatAm" tvg-logo="https://githubusercontent.com" language="English" audio-track="eng" ,Sony Movies HD (Spanish Audio)
+#EXTINF:-1 group-title="Movies" "SonyMovies.ar" tvg-shift="0" tvg-name="Sony Movies LatAm" tvg-logo="https://githubusercontent.com" language="English" audio-track="eng" ,Sony Movies HD (Spanish Audio)
 http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
 
 #EXTINF:-1 group-title="Movies" language="English" audio-track="eng" tvg-name="HBO HD Eng",HBOHD 
